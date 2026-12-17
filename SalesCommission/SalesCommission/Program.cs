@@ -90,6 +90,11 @@ if (isValid)
 
     Console.WriteLine(new string('-', 50));
 
+    Console.WriteLine($"{"Gross Sales",-23}: {grossSales:N2} EGP");
+    Console.WriteLine($"{"Returned Products",-23}: {returnedProducts:N2} EGP");
+    Console.WriteLine($"{"Net Sales",-23}: {netSales:N2} EGP");
+    Console.WriteLine($"{"Monthly Target",-23}: {monthlySalesTarget:N2} EGP");
+    Console.WriteLine($"{"Target Achievement",-23}: {targetAchievement:N2}%");
 }
 else
 {
