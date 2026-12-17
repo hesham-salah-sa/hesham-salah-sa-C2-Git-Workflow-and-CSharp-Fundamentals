@@ -7,3 +7,27 @@ decimal returnedProducts = 6000m;
 decimal monthlySalesTarget = 120000m;
 
 // ========== VALIDATION ==========
+bool isValid = true;
+string errorMessage = "";
+
+if (isValid)
+{
+    // ========== CALCULATIONS ==========
+    decimal netSales = grossSales - returnedProducts;
+
+    // ========== REPORT ==========
+    Console.WriteLine(new string('=', 50));
+    Console.WriteLine($"{new string(' ', 8)}MONTHLY SALES COMPENSATION REPORT");
+    Console.WriteLine(new string('=', 50));
+
+    Console.WriteLine($"{"Employee Name",-23}: {employeeName}");
+
+    Console.WriteLine(new string('-', 50));
+
+    Console.WriteLine($"{"Net Sales",-23}: {netSales:N2} EGP");
+}
+else
+{
+
+}
+
