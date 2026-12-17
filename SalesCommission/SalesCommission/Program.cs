@@ -64,7 +64,20 @@ if (isValid)
         commissionRate = 8m;
     }
 
+    // ========== Original Commission ==========
     decimal originalCommission = netSales * (commissionRate / 100m);
+
+    // ========== RETURN PENALTY ==========
+    decimal returnRate = (returnedProducts / grossSales) * 100m;
+
+    decimal commissionDeduction = 0m;
+
+    if (returnRate > 10m)
+    {
+        commissionDeduction = originalCommission * 50m / 100m;
+    }
+
+    decimal finalCommission = originalCommission - commissionDeduction;
 
     // ========== REPORT ==========
     Console.WriteLine(new string('=', 50));
