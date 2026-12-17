@@ -15,6 +15,8 @@ if (isValid)
     // ========== CALCULATIONS ==========
     decimal netSales = grossSales - returnedProducts;
 
+    decimal targetAchievement = (netSales / monthlySalesTarget) * 100m;
+
     // ========== REPORT ==========
     Console.WriteLine(new string('=', 50));
     Console.WriteLine($"{new string(' ', 8)}MONTHLY SALES COMPENSATION REPORT");
