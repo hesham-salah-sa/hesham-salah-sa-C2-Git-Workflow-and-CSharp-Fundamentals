@@ -92,6 +92,26 @@ if (isValid)
         performanceBonus = 2000m;
     }
 
+    // ========== Performance status ==========
+    string performanceStatus;
+
+    if (targetAchievement >= 150m)
+    {
+        performanceStatus = "Outstanding";
+    }
+    else if (targetAchievement >= 100m)
+    {
+        performanceStatus = "Target Achieved";
+    }
+    else if (targetAchievement >= 50m)
+    {
+        performanceStatus = "Below Target";
+    }
+    else
+    {
+        performanceStatus = "Needs Improvement";
+    }
+
     // ========== Final Compensation ==========
     decimal finalCompensation = basicSalary + finalCommission + performanceBonus;
 
@@ -124,6 +144,9 @@ if (isValid)
     Console.WriteLine(new string('-', 50));
 
     Console.WriteLine($"{"Final Compensation",-23}: {finalCompensation:N2} EGP");
+    Console.WriteLine($"{"Performance Status",-23}: {performanceStatus}");
+
+    Console.WriteLine(new string('=', 50));
 }
 else
 {
