@@ -97,7 +97,7 @@ if (isValid)
 
     // ========== REPORT ==========
     Console.WriteLine(new string('=', 50));
-    Console.WriteLine($"{new string(' ', 8)}MONTHLY COMPENSATION REPORT");
+    Console.WriteLine($"{new string(' ', 9)}MONTHLY SALES COMPENSATION REPORT");
     Console.WriteLine(new string('=', 50));
 
     Console.WriteLine($"{"Employee Name",-23}: {employeeName}");
