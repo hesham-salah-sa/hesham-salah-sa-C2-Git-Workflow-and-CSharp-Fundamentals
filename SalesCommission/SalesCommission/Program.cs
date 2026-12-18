@@ -89,7 +89,7 @@ if (isValid)
 
     if (targetAchievement >= 150m && returnRate <= 5m)
     {
-        performanceBonus = 2000m;
+        performanceBonus = 3000m;
     }
 
     // ========== Performance status ==========
